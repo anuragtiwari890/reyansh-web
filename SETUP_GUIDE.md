@@ -9,11 +9,12 @@ This project uses a serverless Vercel Function (`api/enquiry.js`) with **Nodemai
 | File | Purpose |
 |------|---------|
 | [`api/enquiry.js`](./api/enquiry.js) | Vercel Serverless Function — validates form inputs & sends formatted HTML email |
-| [`vercel.json`](./vercel.json) | Vercel configuration (specifies function memory & execution timeout) |
+| [`vercel.json`](./vercel.json) | Vercel configuration (redirects root `/` to `/vedanta`, function memory & timeouts) |
 | [`.env`](./.env) | Local environment variables (**never commit this file**) |
 | [`.env.example`](./.env.example) | Template reference for required environment variables |
 | [`.gitignore`](./.gitignore) | Excludes `.env`, `node_modules/`, and `.vercel/` from git |
 | [`vedanta.html`](./vedanta.html) | Frontend landing page wired to `POST /api/enquiry` |
+| [`404.html`](./404.html) | Custom luxury 404 page (auto-served by Vercel for any invalid path) |
 
 ---
 

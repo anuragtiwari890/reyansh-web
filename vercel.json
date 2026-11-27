@@ -1,6 +1,23 @@
 {
     "cleanUrls": true,
     "trailingSlash": false,
+    "redirects": [
+        {
+            "source": "/",
+            "destination": "/vedanta",
+            "permanent": false
+        },
+        {
+            "source": "/index",
+            "destination": "/vedanta",
+            "permanent": false
+        },
+        {
+            "source": "/index.html",
+            "destination": "/vedanta",
+            "permanent": false
+        }
+    ],
     "functions": {
         "api/enquiry.js": {
             "memory": 256,

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | Reyansh Vedanta</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="icon" type="image/svg+xml" href="/assets/vedanta-images/Reyansh Vedanta_1.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#A71D3A',
+                            dark: '#85132A',
+                            light: '#C72B4D'
+                        },
+                        accent: {
+                            DEFAULT: '#E5A93C',
+                            light: '#F5C76E',
+                            dark: '#C88D26'
+                        },
+                        dark: {
+                            DEFAULT: '#0B0D13',
+                            card: '#121620',
+                            border: '#1F2432'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Merriweather', 'serif'],
+                        display: ['Outfit', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Ambient luxury glow background */
+        .ambient-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            filter: blur(140px);
+            opacity: 0.22;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatGlow 14s ease-in-out infinite alternate;
+        }
+
+        @keyframes floatGlow {
+            0% {
+                transform: translate(-10%, -10%) scale(1);
+            }
+            100% {
+                transform: translate(15%, 15%) scale(1.15);
+            }
+        }
+
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #FFF1D0 0%, #F5C76E 35%, #E5A93C 70%, #C88D26 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .text-ruby-gradient {
+            background: linear-gradient(135deg, #FF6B8B 0%, #C72B4D 50%, #85132A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-panel {
+            background: rgba(18, 22, 32, 0.78);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(229, 169, 60, 0.18);
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7),
+                        0 0 40px -10px rgba(167, 29, 58, 0.15);
+        }
+
+        .glass-pill {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .glass-pill:hover {
+            background: rgba(229, 169, 60, 0.12);
+            border-color: rgba(229, 169, 60, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* Subtle grid background */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+        }
+
+        /* Pulse ring */
+        @keyframes pulseRing {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(229, 169, 60, 0.4);
+            }
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 20px rgba(229, 169, 60, 0);
+            }
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(229, 169, 60, 0);
+            }
+        }
+
+        .pulse-badge {
+            animation: pulseRing 3s infinite cubic-bezier(0.4, 0, 0.6, 1);
+        }
+    </style>
+</head>
+
+<body class="h-full bg-dark text-slate-200 font-sans antialiased flex flex-col justify-between relative overflow-x-hidden selection:bg-brand selection:text-white">
+
+    <!-- Ambient Glowing Orbs -->
+    <div class="ambient-glow bg-brand top-[-100px] left-[-150px]"></div>
+    <div class="ambient-glow bg-accent bottom-[-150px] right-[-100px] delay-1000"></div>
+
+    <!-- Background architectural grid -->
+    <div class="fixed inset-0 bg-grid pointer-events-none z-0"></div>
+
+    <!-- Header / Brand Logo -->
+    <header class="relative z-10 w-full max-w-7xl mx-auto px-6 py-6 md:py-8 flex items-center justify-between">
+        <a href="/vedanta" class="inline-flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-accent rounded-lg p-1">
+            <div class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center p-2 group-hover:border-accent/50 transition-colors">
+                <img src="/assets/vedanta-images/Reyansh Vedanta_1.svg" alt="Reyansh Vedanta Logo" class="w-full h-full object-contain">
+            </div>
+            <div>
+                <span class="block text-white font-display font-bold text-lg tracking-wider group-hover:text-accent-light transition-colors">REYANSH VEDANTA</span>
+                <span class="block text-slate-400 text-xs font-medium tracking-widest uppercase">Daulat Nagar, Borivali East</span>
+            </div>
+        </a>
+
+        <div class="hidden sm:flex items-center gap-3">
+            <a href="tel:+917039706320" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 transition-all">
+                <svg class="w-3.5 h-3.5 text-accent" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 4V3z"/>
+                </svg>
+                +91 70397 06320
+            </a>
+            <a href="https://wa.me/917039706320?text=Hello%2C%20I%20was%20visiting%20the%20Reyansh%20Vedanta%20website%20and%20would%20like%20more%20information." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-emerald-400 bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-500/20 transition-all">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.301-.15-1.78-.879-2.056-.98-.276-.1-.477-.15-.678.15-.2.301-.778.98-.954 1.18-.176.2-.352.226-.653.076-.301-.15-1.272-.469-2.423-1.496-.897-.8-1.503-1.789-1.68-2.09-.176-.301-.019-.464.132-.614.135-.134.301-.35.452-.525.15-.176.2-.301.3-.502.1-.2.05-.376-.025-.526-.075-.15-.678-1.634-.929-2.239-.244-.589-.493-.509-.678-.518-.176-.009-.377-.009-.578-.009s-.527.075-.803.376c-.276.301-1.054 1.03-1.054 2.512s1.079 2.913 1.23 3.114c.15.2 2.122 3.24 5.14 4.544.718.31 1.279.496 1.716.635.72.23 1.376.197 1.895.12.578-.087 1.78-.727 2.031-1.43.251-.703.251-1.306.176-1.43-.075-.124-.276-.2-.577-.35zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2.05 21.95l4.908-1.336A9.957 9.957 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+                </svg>
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- Main 404 Hero Container -->
+    <main class="relative z-10 flex-1 flex items-center justify-center px-4 sm:px-6 py-8">
+        <div class="w-full max-w-2xl mx-auto text-center">
+            
+            <div class="glass-panel rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+                <!-- Subtle internal accent corner glow -->
+                <div class="absolute -top-16 -right-16 w-40 h-40 bg-accent/20 rounded-full blur-2xl pointer-events-none"></div>
+                <div class="absolute -bottom-16 -left-16 w-40 h-40 bg-brand/20 rounded-full blur-2xl pointer-events-none"></div>
+
+                <!-- 404 Visual Indicator -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-accent/10 border border-accent/30 text-accent-light text-xs sm:text-sm font-semibold tracking-wider uppercase mb-6 pulse-badge">
+                    <span class="w-2 h-2 rounded-full bg-accent animate-ping"></span>
+                    Residence Not Found
+                </div>
+
+                <!-- Big 404 Number -->
+                <h1 class="font-display font-extrabold text-7xl sm:text-9xl tracking-tight mb-2 leading-none">
+                    <span class="text-gold-gradient">4</span><span class="text-ruby-gradient">0</span><span class="text-gold-gradient">4</span>
+                </h1>
+
+                <!-- Heading & Subtitle -->
+                <h2 class="font-serif text-2xl sm:text-3xl text-white font-medium mb-4">
+                    The Address You're Looking for Doesn't Exist
+                </h2>
+                
+                <p class="text-slate-400 text-sm sm:text-base leading-relaxed max-w-lg mx-auto mb-8 font-light">
+                    The page or address you navigated to may have been moved, renamed, or is currently unavailable. Let's guide you back to our flagship residential project.
+                </p>
+
+                <!-- Primary Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8">
+                    <a href="/vedanta" 
+                       id="home-btn"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl font-semibold text-white bg-gradient-to-r from-brand to-brand-light hover:from-brand-dark hover:to-brand shadow-lg shadow-brand/30 hover:shadow-brand/50 hover:scale-[1.02] active:scale-[0.98] transition-all">
+                        <svg class="w-5 h-5 text-accent-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                        </svg>
+                        <span>Explore Reyansh Vedanta</span>
+                    </a>
+
+                    <a href="/vedanta#contact" 
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-semibold text-slate-200 hover:text-white bg-white/5 hover:bg-white/10 border border-white/10 hover:border-accent/40 hover:scale-[1.02] active:scale-[0.98] transition-all">
+                        <svg class="w-4 h-4 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                        </svg>
+                        <span>Contact Sales Team</span>
+                    </a>
+                </div>
+
+                <!-- Auto Redirect Timer -->
+                <div class="pt-6 border-t border-white/10 flex items-center justify-center gap-3 text-xs sm:text-sm text-slate-400">
+                    <svg class="w-4 h-4 text-accent animate-spin" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <span>Automatically taking you to Vedanta in <span id="countdown" class="font-bold text-accent font-mono">10</span>s...</span>
+                    <button id="cancel-timer" class="ml-1 text-slate-400 hover:text-white underline decoration-slate-600 hover:decoration-white transition-colors">Stay here</button>
+                </div>
+
+                <!-- Quick Section Links -->
+                <div class="mt-8 pt-6 border-t border-white/5">
+                    <p class="text-xs uppercase tracking-wider text-slate-500 mb-3 font-semibold">Popular Destinations</p>
+                    <div class="flex flex-wrap items-center justify-center gap-2">
+                        <a href="/vedanta#floor-plans" class="glass-pill px-3 py-1.5 rounded-lg text-xs text-slate-300">Floor Plans (1 & 2 BHK)</a>
+                        <a href="/vedanta#amenities" class="glass-pill px-3 py-1.5 rounded-lg text-xs text-slate-300">Amenities & Rooftop</a>
+                        <a href="/vedanta#connectivity" class="glass-pill px-3 py-1.5 rounded-lg text-xs text-slate-300">Location & Transit</a>
+                        <a href="/vedanta#about" class="glass-pill px-3 py-1.5 rounded-lg text-xs text-slate-300">About Reyansh Group</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 w-full max-w-7xl mx-auto px-6 py-6 text-center text-xs text-slate-500">
+        <p>&copy; <span id="current-year">2026</span> Reyansh Group. All rights reserved. MahaRERA Reg. No: <span class="text-slate-400">PR1180002602217</span></p>
+    </footer>
+
+    <!-- Countdown & Redirect Script -->
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        let secondsRemaining = 10;
+        const countdownEl = document.getElementById('countdown');
+        const cancelBtn = document.getElementById('cancel-timer');
+        let timerActive = true;
+
+        const interval = setInterval(() => {
+            if (!timerActive) return;
+
+            secondsRemaining -= 1;
+            if (countdownEl) {
+                countdownEl.textContent = secondsRemaining;
+            }
+
+            if (secondsRemaining <= 0) {
+                clearInterval(interval);
+                window.location.href = '/vedanta';
+            }
+        }, 1000);
+
+        if (cancelBtn) {
+            cancelBtn.addEventListener('click', () => {
+                timerActive = false;
+                clearInterval(interval);
+                const timerContainer = cancelBtn.parentElement;
+                if (timerContainer) {
+                    timerContainer.innerHTML = '<span class="text-slate-400">Auto-redirect paused. Browse at your convenience.</span>';
+                }
+            });
+        }
+    </script>
+
+</body>
+
+</html>
