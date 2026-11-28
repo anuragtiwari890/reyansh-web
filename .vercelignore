@@ -1,0 +1,18 @@
+# Ignore duplicate / backup HTML files
+vedanta-copy.html
+*-copy.html
+*copy*.html
+
+# Ignore internal documentation & setup files
+SETUP_GUIDE.md
+README.md
+
+# Ignore root-level duplicate print PDFs (brochures are served from assets/vedanta-images/)
+Reyansh Brochure 12x12_Print.pdf
+Reyansh Vedanta Brochure.pdf
+
+# OS & Environment files
+.DS_Store
+Thumbs.db
+.env
+.env.*

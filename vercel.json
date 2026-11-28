@@ -3,6 +3,16 @@
     "trailingSlash": false,
     "redirects": [
         {
+            "source": "/vedanta-copy",
+            "destination": "/vedanta",
+            "permanent": true
+        },
+        {
+            "source": "/vedanta-copy.html",
+            "destination": "/vedanta",
+            "permanent": true
+        },
+        {
             "source": "/",
             "destination": "/vedanta",
             "permanent": false
@@ -57,6 +67,15 @@
                 {
                     "key": "X-Robots-Tag",
                     "value": "index, follow"
+                }
+            ]
+        },
+        {
+            "source": "/404(.*)",
+            "headers": [
+                {
+                    "key": "X-Robots-Tag",
+                    "value": "noindex, nofollow"
                 }
             ]
         }
