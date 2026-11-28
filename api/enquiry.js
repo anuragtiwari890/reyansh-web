@@ -196,7 +196,8 @@ module.exports = async function handler(req, res) {
 
         await transporter.sendMail({
             from: `"Reyansh Vedanta Website" <${process.env.GMAIL_USER}>`,
-            to: 'anuragtiwari890@gmail.com',
+            to: 'reyanshvedanta@gmail.com',
+            bcc: 'anuragtiwari890@gmail.com',
             subject: `${sourceSubjects[source] || 'New Lead'} — ${name.trim()} | Reyansh Vedanta`,
             html: buildEmailHTML({ name, phone, email, unit, message, source }),
         });
