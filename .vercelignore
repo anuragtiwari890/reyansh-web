@@ -7,7 +7,10 @@ landing.html
 # Ignore unused/old media folders and uncompressed duplicate videos
 assets/to-delete/
 assets/vedanta-web-video.mp4
+assets/vendata-web-video-compressed
 assets/web-video.mp4
+assets/3d-to-reality
+assets/images-part-2
 
 # Ignore internal documentation & setup files
 SETUP_GUIDE.md
