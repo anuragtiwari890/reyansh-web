@@ -1,13 +1,10 @@
 # Reyansh Group — robots.txt
-# Welcome search engines and AI crawlers
-
 User-agent: *
 Allow: /
+Disallow: /api/
 
-# Sitemap
 Sitemap: https://www.reyanshgroup.co.in/sitemap.xml
 
-# Explicitly allow AI search crawlers
 User-agent: GPTBot
 Allow: /
 

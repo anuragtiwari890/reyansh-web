@@ -1,7 +1,13 @@
-# Ignore duplicate / backup HTML files
+# Ignore duplicate / backup / unused HTML files
 vedanta-copy.html
 *-copy.html
 *copy*.html
+landing.html
+
+# Ignore unused/old media folders and uncompressed duplicate videos
+assets/to-delete/
+assets/vedanta-web-video.mp4
+assets/web-video.mp4
 
 # Ignore internal documentation & setup files
 SETUP_GUIDE.md

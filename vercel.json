@@ -3,6 +3,21 @@
     "trailingSlash": false,
     "redirects": [
         {
+            "source": "/",
+            "destination": "/vedanta",
+            "permanent": true
+        },
+        {
+            "source": "/index",
+            "destination": "/vedanta",
+            "permanent": true
+        },
+        {
+            "source": "/index.html",
+            "destination": "/vedanta",
+            "permanent": true
+        },
+        {
             "source": "/vedanta-copy",
             "destination": "/vedanta",
             "permanent": true
@@ -11,21 +26,6 @@
             "source": "/vedanta-copy.html",
             "destination": "/vedanta",
             "permanent": true
-        },
-        {
-            "source": "/",
-            "destination": "/vedanta",
-            "permanent": false
-        },
-        {
-            "source": "/index",
-            "destination": "/vedanta",
-            "permanent": false
-        },
-        {
-            "source": "/index.html",
-            "destination": "/vedanta",
-            "permanent": false
         }
     ],
     "functions": {
@@ -35,6 +35,15 @@
         }
     },
     "headers": [
+        {
+            "source": "/assets/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=31536000, immutable"
+                }
+            ]
+        },
         {
             "source": "/llms.txt",
             "headers": [
@@ -62,16 +71,7 @@
             ]
         },
         {
-            "source": "/(.*)",
-            "headers": [
-                {
-                    "key": "X-Robots-Tag",
-                    "value": "index, follow"
-                }
-            ]
-        },
-        {
-            "source": "/404(.*)",
+            "source": "/(404|landing|api)(.*)",
             "headers": [
                 {
                     "key": "X-Robots-Tag",

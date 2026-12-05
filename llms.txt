@@ -6,6 +6,14 @@
 
 Reyansh Vedanta is a MahaRERA-registered (PR1180002602217) residential tower offering thoughtfully designed 1 BHK and 2 BHK lifestyle homes in Daulat Nagar, Borivali East, Mumbai – 400 066. Developed by Reyansh Group, the project stands at the junction of Road No. 4 & 10.
 
+## Project Specifications
+
+- **Status**: Under Construction (New Launch)
+- **Expected Possession**: December 2031
+- **Configurations**: 1 BHK & 2 BHK Lifestyle Residences
+- **MahaRERA Registration**: PR1180002602217
+- **MahaRERA Verification URL**: https://maharerait.maharashtra.gov.in/project/view/65827
+
 ## Location Details
 
 - **Address**: Junction of Road No. 4 & 10, Daulat Nagar, Borivali East, Mumbai – 400 066
@@ -13,11 +21,6 @@ Reyansh Vedanta is a MahaRERA-registered (PR1180002602217) residential tower off
 - **City**: Mumbai, Maharashtra, India
 - **PIN Code**: 400 066
 - **Coordinates**: 19.2307° N, 72.8567° E
-
-## Configurations Available
-
-- 1 BHK Lifestyle Residences
-- 2 BHK Lifestyle Residences
 
 ## Connectivity
 
@@ -66,14 +69,4 @@ Reyansh Vedanta is a MahaRERA-registered (PR1180002602217) residential tower off
 - **Tagline**: Built on Values. Made for Generations.
 - **Phone**: +91 70397 06320
 - **Email**: info@reyanshgroup.co.in
-- **Website**: https://www.reyanshgroup.co.in
-
-## MahaRERA Registration
-
-- **Registration Number**: PR1180002602217
-- **Verification URL**: https://maharerait.maharashtra.gov.in/project/view/65827
-
-## Pages
-
-- [Reyansh Vedanta Project Page](https://www.reyanshgroup.co.in/vedanta): Main project page with highlights, amenities, connectivity, floor plans, and enquiry form.
-- [Reyansh Group Home](https://www.reyanshgroup.co.in): Developer homepage with all projects and company information.
+- **Official Project Page**: https://www.reyanshgroup.co.in/vedanta
